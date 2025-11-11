@@ -100,6 +100,7 @@ export default function Home() {
 
   return (
     <div className="font-sans min-h-screen p-8 sm:p-20 max-w-4xl mx-auto">
+      <h2 className="text-l font-semibold">정보보호학과 92313398 서지영</h2>
       <h1 className="text-2xl font-bold mb-6">Tip Jar</h1>
 
       <section className="mb-6 p-4 border rounded-md">
